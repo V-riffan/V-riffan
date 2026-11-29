@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="40" viewBox="0 0 1200 40">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#ff7fb0" stop-opacity="0"/><stop offset=".5" stop-color="#ff7fb0"/><stop offset="1" stop-color="#9fe8ff" stop-opacity="0"/></linearGradient>
+<linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<filter id="n"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<style>@keyframes run{0%{transform:translateX(-300px)}100%{transform:translateX(1200px)}}@keyframes spin{to{transform:rotate(360deg)}}
+.r{animation:run 3.5s cubic-bezier(.6,0,.4,1) infinite}.d{transform-origin:600px 20px;animation:spin 6s linear infinite}</style>
+<rect x="0" y="19" width="1200" height="2" fill="url(#g)"/>
+<rect class="r" x="0" y="18" width="300" height="4" fill="url(#s)" filter="url(#n)"/>
+<g class="d" filter="url(#n)"><path d="M600 8 L612 20 L600 32 L588 20Z" fill="none" stroke="#ffd6ec" stroke-width="2"/><circle cx="600" cy="20" r="3" fill="#ff7fb0"/></g>
+</svg>

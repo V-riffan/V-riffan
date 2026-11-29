@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="392" viewBox="0 0 1200 392">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0820"/><stop offset="1" stop-color="#1c0b2e"/></linearGradient>
+<linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".8"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<filter id="n" x="-10%" y="-80%" width="120%" height="260%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#ffffff" stroke-opacity=".04"/></pattern></defs>
+<style>@keyframes up{0%{opacity:0;transform:translateX(-20px)}100%{opacity:1;transform:none}}
+@keyframes fill{0%{transform:scaleX(0)}100%{transform:scaleX(1)}}
+@keyframes shine{0%{opacity:0;transform:translateX(0)}10%{opacity:1}60%{opacity:1;transform:translateX(580px)}61%,100%{opacity:0;transform:translateX(580px)}}</style>
+<rect width="1200" height="392" rx="16" fill="url(#bg)"/><rect width="1200" height="392" rx="16" fill="url(#grid)"/>
+<text x="40" y="36" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="12" fill="#8fe6ff" letter-spacing="4" opacity=".8">STATUS WINDOW // ABILITIES</text>
+<text x="1160" y="36" text-anchor="end" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" fill="#ff7fb0" letter-spacing="4">能力値</text>
+<g style="animation:up .6s ease-out 0.30s both">
+  <text x="40" y="80" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="16" font-weight="700" fill="#fff" letter-spacing="3">PYTHON</text>
+  <text x="300" y="80" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="11" fill="#ffd43b" letter-spacing="2">[MAIN]</text>
+  <g transform="skewX(-20)"><rect x="441.8" y="66" width="640" height="18" fill="#1a1030" stroke="#2f2150"/>
+  <rect x="441.8" y="66" width="576" height="18" fill="#ffd43b" style="transform-origin:441.8px 0;animation:fill 1.4s cubic-bezier(.2,.8,.2,1) 0.50s both" filter="url(#n)"/>
+  <rect x="441.8" y="66" width="60" height="18" fill="url(#sh)" style="animation:shine 3s ease-in-out 1.90s infinite;opacity:0"/></g>
+  <text x="1140" y="81" text-anchor="end" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="15" font-weight="700" fill="#ffd43b">90%</text>
+</g><g style="animation:up .6s ease-out 0.48s both">
+  <text x="40" y="126" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="16" font-weight="700" fill="#fff" letter-spacing="3">JAVASCRIPT</text>
+  <text x="300" y="126" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="11" fill="#f7df1e" letter-spacing="2">[MAIN]</text>
+  <g transform="skewX(-20)"><rect x="458.6" y="112" width="640" height="18" fill="#1a1030" stroke="#2f2150"/>
+  <rect x="458.6" y="112" width="512" height="18" fill="#f7df1e" style="transform-origin:458.6px 0;animation:fill 1.4s cubic-bezier(.2,.8,.2,1) 0.68s both" filter="url(#n)"/>
+  <rect x="458.6" y="112" width="60" height="18" fill="url(#sh)" style="animation:shine 3s ease-in-out 2.08s infinite;opacity:0"/></g>
+  <text x="1140" y="127" text-anchor="end" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="15" font-weight="700" fill="#f7df1e">80%</text>
+</g><g style="animation:up .6s ease-out 0.66s both">
+  <text x="40" y="172" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="16" font-weight="700" fill="#fff" letter-spacing="3">HTML</text>
+  <text x="300" y="172" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="11" fill="#ff7a3d" letter-spacing="2">[MAIN]</text>
+  <g transform="skewX(-20)"><rect x="475.3" y="158" width="640" height="18" fill="#1a1030" stroke="#2f2150"/>
+  <rect x="475.3" y="158" width="544" height="18" fill="#ff7a3d" style="transform-origin:475.3px 0;animation:fill 1.4s cubic-bezier(.2,.8,.2,1) 0.86s both" filter="url(#n)"/>
+  <rect x="475.3" y="158" width="60" height="18" fill="url(#sh)" style="animation:shine 3s ease-in-out 2.26s infinite;opacity:0"/></g>
+  <text x="1140" y="173" text-anchor="end" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="15" font-weight="700" fill="#ff7a3d">85%</text>
+</g><g style="animation:up .6s ease-out 0.84s both">
+  <text x="40" y="218" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="16" font-weight="700" fill="#fff" letter-spacing="3">CSS</text>
+  <text x="300" y="218" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="11" fill="#3fa9ff" letter-spacing="2">[MAIN]</text>
+  <g transform="skewX(-20)"><rect x="492.1" y="204" width="640" height="18" fill="#1a1030" stroke="#2f2150"/>
+  <rect x="492.1" y="204" width="512" height="18" fill="#3fa9ff" style="transform-origin:492.1px 0;animation:fill 1.4s cubic-bezier(.2,.8,.2,1) 1.04s both" filter="url(#n)"/>
+  <rect x="492.1" y="204" width="60" height="18" fill="url(#sh)" style="animation:shine 3s ease-in-out 2.44s infinite;opacity:0"/></g>
+  <text x="1140" y="219" text-anchor="end" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="15" font-weight="700" fill="#3fa9ff">80%</text>
+</g><g style="animation:up .6s ease-out 1.02s both">
+  <text x="40" y="264" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="16" font-weight="700" fill="#fff" letter-spacing="3">DATA ANALYTICS</text>
+  <text x="300" y="264" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="11" fill="#7dffb2" letter-spacing="2">[PASSION]</text>
+  <g transform="skewX(-20)"><rect x="508.8" y="250" width="640" height="18" fill="#1a1030" stroke="#2f2150"/>
+  <rect x="508.8" y="250" width="544" height="18" fill="#7dffb2" style="transform-origin:508.8px 0;animation:fill 1.4s cubic-bezier(.2,.8,.2,1) 1.22s both" filter="url(#n)"/>
+  <rect x="508.8" y="250" width="60" height="18" fill="url(#sh)" style="animation:shine 3s ease-in-out 2.62s infinite;opacity:0"/></g>
+  <text x="1140" y="265" text-anchor="end" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="15" font-weight="700" fill="#7dffb2">85%</text>
+</g><g style="animation:up .6s ease-out 1.20s both">
+  <text x="40" y="310" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="16" font-weight="700" fill="#fff" letter-spacing="3">AI · LLMs</text>
+  <text x="300" y="310" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="11" fill="#ff7fb0" letter-spacing="2">[PASSION]</text>
+  <g transform="skewX(-20)"><rect x="525.6" y="296" width="640" height="18" fill="#1a1030" stroke="#2f2150"/>
+  <rect x="525.6" y="296" width="563" height="18" fill="#ff7fb0" style="transform-origin:525.6px 0;animation:fill 1.4s cubic-bezier(.2,.8,.2,1) 1.40s both" filter="url(#n)"/>
+  <rect x="525.6" y="296" width="60" height="18" fill="url(#sh)" style="animation:shine 3s ease-in-out 2.80s infinite;opacity:0"/></g>
+  <text x="1140" y="311" text-anchor="end" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="15" font-weight="700" fill="#ff7fb0">88%</text>
+</g><g style="animation:up .6s ease-out 1.38s both">
+  <text x="40" y="356" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="16" font-weight="700" fill="#fff" letter-spacing="3">JAVA</text>
+  <text x="300" y="356" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="11" fill="#b79bff" letter-spacing="2">[TRAINING]</text>
+  <g transform="skewX(-20)"><rect x="542.3" y="342" width="640" height="18" fill="#1a1030" stroke="#2f2150"/>
+  <rect x="542.3" y="342" width="192" height="18" fill="#b79bff" style="transform-origin:542.3px 0;animation:fill 1.4s cubic-bezier(.2,.8,.2,1) 1.58s both" filter="url(#n)"/>
+  <rect x="542.3" y="342" width="60" height="18" fill="url(#sh)" style="animation:shine 3s ease-in-out 2.98s infinite;opacity:0"/></g>
+  <text x="1140" y="357" text-anchor="end" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="15" font-weight="700" fill="#b79bff">LV.1</text>
+</g>
+</svg>

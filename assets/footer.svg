@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff6a5b"/><stop offset=".35" stop-color="#7a1f6b"/><stop offset="1" stop-color="#0b0820"/></linearGradient>
+<linearGradient id="petal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd1e3"/><stop offset="1" stop-color="#ff7fb0"/></linearGradient>
+<filter id="n"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="c"><rect width="1200" height="200" rx="18"/></clipPath></defs>
+<style>@keyframes fall0{0%{transform:translate(0,0) rotate(0deg)}100%{transform:translate(-80px,260px) rotate(360deg)}}@keyframes fall1{0%{transform:translate(0,0) rotate(0deg)}100%{transform:translate(-130px,260px) rotate(-300deg)}}@keyframes fall2{0%{transform:translate(0,0) rotate(0deg)}100%{transform:translate(-180px,260px) rotate(480deg)}}@keyframes fall3{0%{transform:translate(0,0) rotate(0deg)}100%{transform:translate(-230px,260px) rotate(-420deg)}}@keyframes wv{0%{transform:translateX(0)}100%{transform:translateX(-600px)}}@keyframes in{0%{opacity:0;letter-spacing:30px}100%{opacity:1;letter-spacing:8px}}
+@keyframes bl{0%,100%{opacity:.4}50%{opacity:1}}
+.w1{animation:wv 12s linear infinite}.w2{animation:wv 8s linear infinite reverse}.tt{animation:in 2.2s cubic-bezier(.2,.8,.2,1) both}.ar{animation:bl 1.6s ease-in-out infinite}</style>
+<g clip-path="url(#c)"><rect width="1200" height="200" fill="url(#bg)"/>
+<g><g style="animation:fall0 13.0s linear -10.9s infinite" class="pt"><path transform="translate(926,-20) scale(1.19)" d="M0 3 L-2.5 -2 C-9 1 -10 12 0 19 C10 12 9 1 2.5 -2Z" fill="url(#petal)" opacity="0.89"/></g>
+<g style="animation:fall1 10.6s linear -8.8s infinite" class="pt"><path transform="translate(388,-20) scale(0.65)" d="M0 3 L-2.5 -2 C-9 1 -10 12 0 19 C10 12 9 1 2.5 -2Z" fill="url(#petal)" opacity="0.73"/></g>
+<g style="animation:fall2 12.7s linear -9.7s infinite" class="pt"><path transform="translate(290,-20) scale(0.57)" d="M0 3 L-2.5 -2 C-9 1 -10 12 0 19 C10 12 9 1 2.5 -2Z" fill="url(#petal)" opacity="0.94"/></g>
+<g style="animation:fall3 11.3s linear -2.2s infinite" class="pt"><path transform="translate(927,-20) scale(1.02)" d="M0 3 L-2.5 -2 C-9 1 -10 12 0 19 C10 12 9 1 2.5 -2Z" fill="url(#petal)" opacity="0.58"/></g>
+<g style="animation:fall0 8.7s linear -0.4s infinite" class="pt"><path transform="translate(73,-20) scale(0.65)" d="M0 3 L-2.5 -2 C-9 1 -10 12 0 19 C10 12 9 1 2.5 -2Z" fill="url(#petal)" opacity="0.73"/></g>
+<g style="animation:fall1 11.5s linear -7.0s infinite" class="pt"><path transform="translate(400,-20) scale(0.92)" d="M0 3 L-2.5 -2 C-9 1 -10 12 0 19 C10 12 9 1 2.5 -2Z" fill="url(#petal)" opacity="0.81"/></g>
+<g style="animation:fall2 14.0s linear -11.8s infinite" class="pt"><path transform="translate(833,-20) scale(1.30)" d="M0 3 L-2.5 -2 C-9 1 -10 12 0 19 C10 12 9 1 2.5 -2Z" fill="url(#petal)" opacity="0.85"/></g>
+<g style="animation:fall3 7.5s linear -10.7s infinite" class="pt"><path transform="translate(1050,-20) scale(0.73)" d="M0 3 L-2.5 -2 C-9 1 -10 12 0 19 C10 12 9 1 2.5 -2Z" fill="url(#petal)" opacity="0.89"/></g>
+<g style="animation:fall0 7.1s linear -9.6s infinite" class="pt"><path transform="translate(791,-20) scale(0.55)" d="M0 3 L-2.5 -2 C-9 1 -10 12 0 19 C10 12 9 1 2.5 -2Z" fill="url(#petal)" opacity="0.92"/></g>
+<g style="animation:fall1 13.9s linear -5.6s infinite" class="pt"><path transform="translate(107,-20) scale(0.88)" d="M0 3 L-2.5 -2 C-9 1 -10 12 0 19 C10 12 9 1 2.5 -2Z" fill="url(#petal)" opacity="0.80"/></g>
+<g style="animation:fall2 9.2s linear -0.2s infinite" class="pt"><path transform="translate(552,-20) scale(0.77)" d="M0 3 L-2.5 -2 C-9 1 -10 12 0 19 C10 12 9 1 2.5 -2Z" fill="url(#petal)" opacity="0.60"/></g>
+<g style="animation:fall3 10.3s linear -6.8s infinite" class="pt"><path transform="translate(206,-20) scale(0.51)" d="M0 3 L-2.5 -2 C-9 1 -10 12 0 19 C10 12 9 1 2.5 -2Z" fill="url(#petal)" opacity="0.73"/></g>
+<g style="animation:fall0 12.4s linear -5.9s infinite" class="pt"><path transform="translate(390,-20) scale(1.29)" d="M0 3 L-2.5 -2 C-9 1 -10 12 0 19 C10 12 9 1 2.5 -2Z" fill="url(#petal)" opacity="0.71"/></g>
+<g style="animation:fall1 13.1s linear -13.6s infinite" class="pt"><path transform="translate(435,-20) scale(0.50)" d="M0 3 L-2.5 -2 C-9 1 -10 12 0 19 C10 12 9 1 2.5 -2Z" fill="url(#petal)" opacity="0.95"/></g></g>
+<g class="w1"><path d="M0 150 Q150 120 300 150 T600 150 T900 150 T1200 150 T1500 150 T1800 150 V200 H0Z" fill="#1a0830" opacity=".7"/></g>
+<g class="w2"><path d="M-600 170 Q-450 145 -300 170 T0 170 T300 170 T600 170 T900 170 T1200 170 T1500 170 T1800 170 T2100 170 V200 H-600Z" fill="#0b0820"/></g>
+<text x="600" y="92" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="30" font-weight="800" fill="#fff" filter="url(#n)" class="tt">TO BE CONTINUED</text>
+<g class="ar" transform="translate(860,72)"><path d="M0 0 H50 L64 12 L50 24 H0Z" fill="none" stroke="#ffd6ec" stroke-width="2.5"/></g>
+<text x="600" y="122" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#ffd6ec" opacity=".85" letter-spacing="6">続く · THANKS FOR VISITING</text>
+</g></svg>
