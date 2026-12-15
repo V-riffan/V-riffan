@@ -24,7 +24,7 @@
 name:       Valentino
 class:      Data Analyst · AI Enthusiast
 main_skills: [Python, HTML, CSS, JavaScript]
-in_training: [Java]
+in_training: [Java, Kotlin, Android]
 passion:    [Data Analytics, Artificial Intelligence, LLMs]
 favorite_ai: Claude 🧡  (ChatGPT as sidekick)
 mission:    Turn raw data into insight and ideas into working apps
@@ -41,7 +41,7 @@ fun_fact:   Debugs best with a lo-fi anime soundtrack 🎧
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,js,html,css,java,git,github,vscode&theme=dark&perline=8" alt="Python, JavaScript, HTML, CSS, Java, Git, GitHub, VS Code"/>
+  <img src="https://skillicons.dev/icons?i=py,js,html,css,java,kotlin,androidstudio,git,github,vscode&theme=dark&perline=10" alt="Python, JavaScript, HTML, CSS, Java, Kotlin, Android Studio, Git, GitHub, VS Code"/>
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/Pandas-120a24?style=for-the-badge&logo=pandas&logoColor=9fe8ff" alt="Pandas"/>
@@ -77,9 +77,35 @@ fun_fact:   Debugs best with a lo-fi anime soundtrack 🎧
 <img src="./assets/sec-projects.svg" height="56"/>
 
 <p align="center">
-  <a href="https://github.com/V-riffan/Process-Mining"><img src="https://github-readme-stats.vercel.app/api/pin/?username=V-riffan&repo=Process-Mining&hide_border=true&bg_color=0b0820&title_color=ff7fb0&text_color=ffd6ec&icon_color=9fe8ff" alt="Quest 1"/></a>
-  <a href="https://github.com/V-riffan/WebsiteTampilanSederhana"><img src="https://github-readme-stats.vercel.app/api/pin/?username=V-riffan&repo=WebsiteTampilanSederhana&hide_border=true&bg_color=0b0820&title_color=ff7fb0&text_color=ffd6ec&icon_color=9fe8ff" alt="Quest 2"/></a>
+  <a href="https://github.com/V-riffan/Process-Mining"><img src="https://github-readme-stats.vercel.app/api/pin/?username=V-riffan&repo=Process-Mining&hide_border=true&bg_color=0b0820&title_color=ff7fb0&text_color=ffd6ec&icon_color=9fe8ff" alt="Process-Mining"/></a>
+  <a href="https://github.com/V-riffan/WebsiteTampilanSederhana"><img src="https://github-readme-stats.vercel.app/api/pin/?username=V-riffan&repo=WebsiteTampilanSederhana&hide_border=true&bg_color=0b0820&title_color=ff7fb0&text_color=ffd6ec&icon_color=9fe8ff" alt="WebsiteTampilanSederhana"/></a>
 </p>
+<p align="center">
+  <a href="https://github.com/V-riffan/Kalkulator_Sederhana"><img src="https://github-readme-stats.vercel.app/api/pin/?username=V-riffan&repo=Kalkulator_Sederhana&hide_border=true&bg_color=0b0820&title_color=ff7fb0&text_color=ffd6ec&icon_color=9fe8ff" alt="Kalkulator_Sederhana"/></a>
+  <a href="https://github.com/V-riffan/LoginProfile_Android"><img src="https://github-readme-stats.vercel.app/api/pin/?username=V-riffan&repo=LoginProfile_Android&hide_border=true&bg_color=0b0820&title_color=ff7fb0&text_color=ffd6ec&icon_color=9fe8ff" alt="LoginProfile_Android"/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/V-riffan/ListMahasiswaDatabase_Android"><img src="https://github-readme-stats.vercel.app/api/pin/?username=V-riffan&repo=ListMahasiswaDatabase_Android&hide_border=true&bg_color=0b0820&title_color=ff7fb0&text_color=ffd6ec&icon_color=9fe8ff" alt="ListMahasiswaDatabase_Android"/></a>
+  <a href="https://github.com/V-riffan/TicTacToe-GREENFOOT"><img src="https://github-readme-stats.vercel.app/api/pin/?username=V-riffan&repo=TicTacToe-GREENFOOT&hide_border=true&bg_color=0b0820&title_color=ff7fb0&text_color=ffd6ec&icon_color=9fe8ff" alt="TicTacToe-GREENFOOT"/></a>
+</p>
+
+<details>
+<summary><b>📜 Full quest log</b></summary>
+
+| Arc | Quest | Story | Tech |
+|---|---|---|---|
+| 📊 Data | [Process-Mining](https://github.com/V-riffan/Process-Mining) | Process mining & data analysis | `Data Analytics` |
+| 📱 Android | [Kalkulator_Sederhana](https://github.com/V-riffan/Kalkulator_Sederhana) | Simple Android calculator | `Kotlin` |
+| 📱 Android | [UTS_LOGIN](https://github.com/V-riffan/UTS_LOGIN) | Login screen (mid-term project) | `Kotlin` |
+| 📱 Android | [LoginProfile_Android](https://github.com/V-riffan/LoginProfile_Android) | Login + profile app | `Java` |
+| 📱 Android | [ListMahasiswaDatabase_Android](https://github.com/V-riffan/ListMahasiswaDatabase_Android) | Student list with local database | `Java` |
+| 📱 Android | [MahasiswaDatabase_ListAndroidS](https://github.com/V-riffan/MahasiswaDatabase_ListAndroidS) | Student database list (v2) | `Java` |
+| 📱 Android | [LISTVIEW-ANDORID](https://github.com/V-riffan/LISTVIEW-ANDORID) | ListView practice | `Java` |
+| 🌐 Web | [WebsiteTampilanSederhana](https://github.com/V-riffan/WebsiteTampilanSederhana) | Simple website layout | `HTML · CSS` |
+| 🌐 Web | [Forum_Session](https://github.com/V-riffan/Forum_Session) | Simple forum form page | `HTML · CSS` |
+| 🎮 Game | [TicTacToe-GREENFOOT](https://github.com/V-riffan/TicTacToe-GREENFOOT) | Tic Tac Toe built in Greenfoot | `Java` |
+
+</details>
 
 <!-- ===================== ENDING ===================== -->
 <p align="center">
