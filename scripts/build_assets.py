@@ -396,7 +396,7 @@ def hero():
     for (cx, cy) in [(152, 10), (156, 14), (150, 14)]:
         b.append(f'<rect x="{cx * P}" y="{cy * P}" width="{2 * P}" height="{P}" fill="#c9d1e8"/>')
     # clouds drifting
-    for i, (cy, dur, delay, sc) in enumerate([(20, 60, 0, 5), (32, 80, -30, 4), (14, 95, -60, 4)]):
+    for cy, dur, delay, sc in [(20, 60, 0, 5), (32, 80, -30, 4), (14, 95, -60, 4)]:
         b.append(f'<g class="cloud" style="animation-duration:{dur}s;animation-delay:{delay}s">'
                  f'{sprite(CLOUD, 0, cy * P, sc)}</g>')
     # back mountains
@@ -466,7 +466,7 @@ def hero():
     # knight walking
     kn = (f'<g class="fa">{sprite(KNIGHT_A, 0, 0, P)}</g>'
           f'<g class="fb">{sprite(KNIGHT_B, 0, 0, P)}</g>')
-    b.append(f'<g class="knight" transform="translate(0 {(gy - 15) * P})">{kn}</g>')
+    b.append(f'<g class="knight">{kn}</g>')
     # title
     b.append(pixel_text("VALENTINO", W // 2, 54, 9, "#ffcc4d", "#0d0b1e", "#ff8a3d", "middle", sh=6))
     b.append(pixel_text("DATA MAGE * AI ADVENTURER", W // 2, 140, 3, "#fff4e0", "#0d0b1e", None, "middle", sh=3))
@@ -509,7 +509,6 @@ def divider():
     for i, x in enumerate([300, 600, 900]):
         g = ICONS["gem"] if i != 1 else ICONS["sword"]
         w = len(g[0]) * P
-        b.append(f'<rect x="{x - w // 2 - 12}" y="16" width="{w + 24}" height="8" fill="#ffffff" opacity="0"/>')
         b.append(sprite(g, x - w // 2, 20 - len(g) * P // 2, P))
     for i, x in enumerate([150, 450, 750, 1050]):
         b.append(f'<g class="sp" style="animation-delay:{-i * .35}s">'
@@ -550,7 +549,7 @@ def skills():
     b.append(f'<rect width="{W}" height="{H}" fill="#0d0b1e"/>')
     # left: character portrait window
     b.append(window(16, 16, 340, 360))
-    b.append(f'<rect x="56" y="52" width="260" height="170" fill="#2b2466"/>')
+    b.append('<rect x="56" y="52" width="260" height="170" fill="#2b2466"/>')
     for x in range(56, 316, 20):
         b.append(f'<rect x="{x + (10 if (x // 20) % 2 else 0)}" y="200" width="10" height="22" fill="#1f6e46"/>')
     b.append(f'<g class="fa">{sprite(KNIGHT_A, 141, 70, 9)}</g><g class="fb">{sprite(KNIGHT_B, 141, 70, 9)}</g>')
